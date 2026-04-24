@@ -1,0 +1,2361 @@
+{
+    "total_test_images": 312,
+    "total_flagged_examples": 90,
+    "total_wrong_predictions": 71,
+    "total_low_confidence_correct": 19,
+    "most_confused_pairs": {
+        "ACK -> BCC": 24,
+        "BCC -> ACK": 13,
+        "SEK -> NEV": 9,
+        "NEV -> BCC": 7,
+        "NEV -> SEK": 6,
+        "BCC -> SEK": 3,
+        "SEK -> ACK": 3,
+        "ACK -> SEK": 2,
+        "BCC -> NEV": 2,
+        "ACK -> NEV": 1,
+        "SEK -> BCC": 1
+    },
+    "detailed_errors": [
+        {
+            "filename": "PAT_1064_273_980.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.7797665596008301,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.7797665596008301
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.19157150387763977
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0252117607742548
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0034501429181545973
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1065_275_136.png",
+            "true_class": "ACK",
+            "predicted_class": "ACK",
+            "confidence": 0.5369377732276917,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.5369377732276917
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.45838361978530884
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.003191401483491063
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0014872035244479775
+                }
+            ]
+        },
+        {
+            "filename": "PAT_148_220_174.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.7505893707275391,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.7505893707275391
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.23018847405910492
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.013191236183047295
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0060309735126793385
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1528_1795_12.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.7090456485748291,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.7090456485748291
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.2885202467441559
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0012410213239490986
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0011931166518479586
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1545_1867_547.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.6698040962219238,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.6698040962219238
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.32946527004241943
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0005149194621481001
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.00021568693045992404
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1557_2399_681.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.6306563019752502,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.6306563019752502
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.36268365383148193
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.004914578050374985
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.001745448331348598
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1762_3332_245.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.7329475283622742,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.7329475283622742
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.26636597514152527
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0004025640373583883
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.00028399680741131306
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1786_3419_768.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.6560071110725403,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.6560071110725403
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.34381112456321716
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.00013899461191613227
+                },
+                {
+                    "class": "SEK",
+                    "score": 4.2782805394381285e-05
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1818_3568_132.png",
+            "true_class": "ACK",
+            "predicted_class": "ACK",
+            "confidence": 0.5574931502342224,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.5574931502342224
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.23070529103279114
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.12947025895118713
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.08233124017715454
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1969_3980_995.png",
+            "true_class": "ACK",
+            "predicted_class": "SEK",
+            "confidence": 0.6072633266448975,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.6072633266448975
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.25277143716812134
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.0885593369603157
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.05140586942434311
+                }
+            ]
+        },
+        {
+            "filename": "PAT_2068_4424_995.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.6922786235809326,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.6922786235809326
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.30765700340270996
+                },
+                {
+                    "class": "NEV",
+                    "score": 4.133791662752628e-05
+                },
+                {
+                    "class": "SEK",
+                    "score": 2.305365887877997e-05
+                }
+            ]
+        },
+        {
+            "filename": "PAT_2114_4609_615.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.6814488172531128,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.6814488172531128
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.16889341175556183
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.14462904632091522
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.005028717219829559
+                }
+            ]
+        },
+        {
+            "filename": "PAT_309_663_812.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.9999744892120361,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.9999744892120361
+                },
+                {
+                    "class": "ACK",
+                    "score": 2.5213939807144925e-05
+                },
+                {
+                    "class": "NEV",
+                    "score": 2.756451635832491e-07
+                },
+                {
+                    "class": "SEK",
+                    "score": 8.627483727430274e-10
+                }
+            ]
+        },
+        {
+            "filename": "PAT_356_4511_960.png",
+            "true_class": "ACK",
+            "predicted_class": "NEV",
+            "confidence": 0.4467114806175232,
+            "is_wrong_prediction": true,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.4467114806175232
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.32719090580940247
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.1390717476606369
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.08702586591243744
+                }
+            ]
+        },
+        {
+            "filename": "PAT_384_782_292.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.5031106472015381,
+            "is_wrong_prediction": true,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.5031106472015381
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.4965232312679291
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.00020922925614286214
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.00015690458531025797
+                }
+            ]
+        },
+        {
+            "filename": "PAT_388_1589_976.png",
+            "true_class": "ACK",
+            "predicted_class": "ACK",
+            "confidence": 0.5781887769699097,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.5781887769699097
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.4203302264213562
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0008947586757130921
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0005862247780896723
+                }
+            ]
+        },
+        {
+            "filename": "PAT_388_4500_103.png",
+            "true_class": "ACK",
+            "predicted_class": "ACK",
+            "confidence": 0.5176701545715332,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.5176701545715332
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.4716135561466217
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.006718817166984081
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.003997527062892914
+                }
+            ]
+        },
+        {
+            "filename": "PAT_393_793_852.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.8876749277114868,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.8876749277114868
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.11221825331449509
+                },
+                {
+                    "class": "NEV",
+                    "score": 8.732028800295666e-05
+                },
+                {
+                    "class": "SEK",
+                    "score": 1.946462543855887e-05
+                }
+            ]
+        },
+        {
+            "filename": "PAT_419_2767_323.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.6255888342857361,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.6255888342857361
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.37400615215301514
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.00022415525745600462
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.00018083772738464177
+                }
+            ]
+        },
+        {
+            "filename": "PAT_526_3205_611.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.9854699373245239,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.9854699373245239
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.014477466233074665
+                },
+                {
+                    "class": "NEV",
+                    "score": 4.971788075636141e-05
+                },
+                {
+                    "class": "SEK",
+                    "score": 2.8518422823253786e-06
+                }
+            ]
+        },
+        {
+            "filename": "PAT_571_1097_652.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.9764313697814941,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.9764313697814941
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.023553887382149696
+                },
+                {
+                    "class": "NEV",
+                    "score": 1.2868585145042744e-05
+                },
+                {
+                    "class": "SEK",
+                    "score": 1.8345225498705986e-06
+                }
+            ]
+        },
+        {
+            "filename": "PAT_86_1082_220.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.8373746871948242,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.8373746871948242
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.15830163657665253
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0029082722030580044
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0014154422096908092
+                }
+            ]
+        },
+        {
+            "filename": "PAT_86_1082_41.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.9794288277626038,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.9794288277626038
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.020517561584711075
+                },
+                {
+                    "class": "NEV",
+                    "score": 4.798759619006887e-05
+                },
+                {
+                    "class": "SEK",
+                    "score": 5.631209660350578e-06
+                }
+            ]
+        },
+        {
+            "filename": "PAT_86_131_107.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.6576394438743591,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.6576394438743591
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.20462347567081451
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.09921739250421524
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.03851967677474022
+                }
+            ]
+        },
+        {
+            "filename": "PAT_880_1673_410.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.7440805435180664,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.7440805435180664
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.2531023323535919
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.001492591225542128
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0013245297595858574
+                }
+            ]
+        },
+        {
+            "filename": "PAT_880_1674_223.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.6804630160331726,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.6804630160331726
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.3192518949508667
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.00017687695799395442
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0001081170339602977
+                }
+            ]
+        },
+        {
+            "filename": "PAT_880_1675_704.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.5655542016029358,
+            "is_wrong_prediction": true,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.5655542016029358
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.42629188299179077
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.005428525619208813
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0027253564912825823
+                }
+            ]
+        },
+        {
+            "filename": "PAT_886_4635_304.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.9661654829978943,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.9661654829978943
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.033629655838012695
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.00016253282956313342
+                },
+                {
+                    "class": "SEK",
+                    "score": 4.240512862452306e-05
+                }
+            ]
+        },
+        {
+            "filename": "PAT_920_1748_942.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.9690695405006409,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.9690695405006409
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.030836740508675575
+                },
+                {
+                    "class": "NEV",
+                    "score": 8.10083220130764e-05
+                },
+                {
+                    "class": "SEK",
+                    "score": 1.2714697732008062e-05
+                }
+            ]
+        },
+        {
+            "filename": "PAT_921_1750_313.png",
+            "true_class": "ACK",
+            "predicted_class": "BCC",
+            "confidence": 0.8251047134399414,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.8251047134399414
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.16722533106803894
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.005219755228608847
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.002450200030580163
+                }
+            ]
+        },
+        {
+            "filename": "PAT_983_1853_985.png",
+            "true_class": "ACK",
+            "predicted_class": "SEK",
+            "confidence": 0.9767802357673645,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.9767802357673645
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.011391636915504932
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.00886016059666872
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.00296802818775177
+                }
+            ]
+        },
+        {
+            "filename": "PAT_112_168_360.png",
+            "true_class": "BCC",
+            "predicted_class": "SEK",
+            "confidence": 0.8302199244499207,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.8302199244499207
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.08784648030996323
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.07408707588911057
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.007846441119909286
+                }
+            ]
+        },
+        {
+            "filename": "PAT_112_171_863.png",
+            "true_class": "BCC",
+            "predicted_class": "ACK",
+            "confidence": 0.9089435338973999,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.9089435338973999
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.08754013478755951
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0017771206330507994
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0017391658620908856
+                }
+            ]
+        },
+        {
+            "filename": "PAT_211_318_942.png",
+            "true_class": "BCC",
+            "predicted_class": "BCC",
+            "confidence": 0.5238949060440063,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.5238949060440063
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.4395255744457245
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.01958395354449749
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.01699559949338436
+                }
+            ]
+        },
+        {
+            "filename": "PAT_291_446_704.png",
+            "true_class": "BCC",
+            "predicted_class": "BCC",
+            "confidence": 0.5454978346824646,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.5454978346824646
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.45388683676719666
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0003941034956369549
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.00022123496455606073
+                }
+            ]
+        },
+        {
+            "filename": "PAT_316_674_318.png",
+            "true_class": "BCC",
+            "predicted_class": "BCC",
+            "confidence": 0.5893759727478027,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.5893759727478027
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.41038480401039124
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.00017495387874078006
+                },
+                {
+                    "class": "NEV",
+                    "score": 6.424461753340438e-05
+                }
+            ]
+        },
+        {
+            "filename": "PAT_388_1590_169.png",
+            "true_class": "BCC",
+            "predicted_class": "ACK",
+            "confidence": 0.936290442943573,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.936290442943573
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.06061674281954765
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0025143141392618418
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0005784292588941753
+                }
+            ]
+        },
+        {
+            "filename": "PAT_388_1590_328.png",
+            "true_class": "BCC",
+            "predicted_class": "ACK",
+            "confidence": 0.4985447824001312,
+            "is_wrong_prediction": true,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.4985447824001312
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.4969099164009094
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.003647966543212533
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0008973231306299567
+                }
+            ]
+        },
+        {
+            "filename": "PAT_388_1590_518.png",
+            "true_class": "BCC",
+            "predicted_class": "ACK",
+            "confidence": 0.5164893865585327,
+            "is_wrong_prediction": true,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.5164893865585327
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.48319363594055176
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.00020564922306220978
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0001113495382014662
+                }
+            ]
+        },
+        {
+            "filename": "PAT_550_1045_81.png",
+            "true_class": "BCC",
+            "predicted_class": "BCC",
+            "confidence": 0.48599183559417725,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.48599183559417725
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.41656726598739624
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.06790899485349655
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.029531802982091904
+                }
+            ]
+        },
+        {
+            "filename": "PAT_601_1147_889.png",
+            "true_class": "BCC",
+            "predicted_class": "SEK",
+            "confidence": 0.7888892292976379,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.7888892292976379
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.13160234689712524
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.06491006910800934
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.01459832489490509
+                }
+            ]
+        },
+        {
+            "filename": "PAT_601_1147_943.png",
+            "true_class": "BCC",
+            "predicted_class": "ACK",
+            "confidence": 0.7200559973716736,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.7200559973716736
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.2784295678138733
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.000855419144500047
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.000658987439237535
+                }
+            ]
+        },
+        {
+            "filename": "PAT_639_1208_986.png",
+            "true_class": "BCC",
+            "predicted_class": "ACK",
+            "confidence": 0.9855755567550659,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.9855755567550659
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.014153988100588322
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0002116326941177249
+                },
+                {
+                    "class": "NEV",
+                    "score": 5.8908055507345125e-05
+                }
+            ]
+        },
+        {
+            "filename": "PAT_662_1251_380.png",
+            "true_class": "BCC",
+            "predicted_class": "NEV",
+            "confidence": 0.7969728708267212,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.7969728708267212
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.10246055573225021
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.07313921302556992
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.027427392080426216
+                }
+            ]
+        },
+        {
+            "filename": "PAT_662_1251_43.png",
+            "true_class": "BCC",
+            "predicted_class": "NEV",
+            "confidence": 0.7835633158683777,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.7835633158683777
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.1376057118177414
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.07379362732172012
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.005037351977080107
+                }
+            ]
+        },
+        {
+            "filename": "PAT_667_1264_8.png",
+            "true_class": "BCC",
+            "predicted_class": "ACK",
+            "confidence": 0.7140856385231018,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.7140856385231018
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.28589287400245667
+                },
+                {
+                    "class": "SEK",
+                    "score": 1.3612661859951913e-05
+                },
+                {
+                    "class": "NEV",
+                    "score": 7.86018335929839e-06
+                }
+            ]
+        },
+        {
+            "filename": "PAT_728_1381_63.png",
+            "true_class": "BCC",
+            "predicted_class": "ACK",
+            "confidence": 0.8644754886627197,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.8644754886627197
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.1350107043981552
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.00038317227154038846
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0001306509511778131
+                }
+            ]
+        },
+        {
+            "filename": "PAT_730_1385_585.png",
+            "true_class": "BCC",
+            "predicted_class": "BCC",
+            "confidence": 0.5827624797821045,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.5827624797821045
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.3250538110733032
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0847560241818428
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.007427659351378679
+                }
+            ]
+        },
+        {
+            "filename": "PAT_768_1450_402.png",
+            "true_class": "BCC",
+            "predicted_class": "ACK",
+            "confidence": 0.6427156925201416,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.6427156925201416
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.35654857754707336
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0005511188646778464
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0001846127852331847
+                }
+            ]
+        },
+        {
+            "filename": "PAT_788_1503_168.png",
+            "true_class": "BCC",
+            "predicted_class": "SEK",
+            "confidence": 0.9880521297454834,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.9880521297454834
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.005358872003853321
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.003765428438782692
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.002823485527187586
+                }
+            ]
+        },
+        {
+            "filename": "PAT_788_1503_541.png",
+            "true_class": "BCC",
+            "predicted_class": "BCC",
+            "confidence": 0.4193568527698517,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.4193568527698517
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.39434048533439636
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.14295940101146698
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.043343186378479004
+                }
+            ]
+        },
+        {
+            "filename": "PAT_812_1625_430.png",
+            "true_class": "BCC",
+            "predicted_class": "ACK",
+            "confidence": 0.9193701148033142,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.9193701148033142
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.08053537458181381
+                },
+                {
+                    "class": "SEK",
+                    "score": 5.370007784222253e-05
+                },
+                {
+                    "class": "NEV",
+                    "score": 4.074967364431359e-05
+                }
+            ]
+        },
+        {
+            "filename": "PAT_86_1109_306.png",
+            "true_class": "BCC",
+            "predicted_class": "ACK",
+            "confidence": 0.7652869820594788,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.7652869820594788
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.2327367514371872
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.001822770806029439
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0001535265619168058
+                }
+            ]
+        },
+        {
+            "filename": "PAT_981_1848_486.png",
+            "true_class": "BCC",
+            "predicted_class": "ACK",
+            "confidence": 0.8741427659988403,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.8741427659988403
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.12439753115177155
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0012820918345823884
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.00017751962877810001
+                }
+            ]
+        },
+        {
+            "filename": "PAT_981_1848_906.png",
+            "true_class": "BCC",
+            "predicted_class": "ACK",
+            "confidence": 0.7062809467315674,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.7062809467315674
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.2924848198890686
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0011346719693392515
+                },
+                {
+                    "class": "NEV",
+                    "score": 9.957611473510042e-05
+                }
+            ]
+        },
+        {
+            "filename": "PAT_988_1858_944.png",
+            "true_class": "BCC",
+            "predicted_class": "BCC",
+            "confidence": 0.5644010901451111,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.5644010901451111
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.4083915948867798
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.02364525757730007
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0035620066337287426
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1089_375_60.png",
+            "true_class": "NEV",
+            "predicted_class": "BCC",
+            "confidence": 0.5972467064857483,
+            "is_wrong_prediction": true,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.5972467064857483
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.3673582673072815
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.023769354447722435
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0116256820037961
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1089_375_677.png",
+            "true_class": "NEV",
+            "predicted_class": "NEV",
+            "confidence": 0.2858169972896576,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.2858169972896576
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.2690597474575043
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.2406700998544693
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.20445315539836884
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1179_641_735.png",
+            "true_class": "NEV",
+            "predicted_class": "SEK",
+            "confidence": 0.9698374271392822,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.9698374271392822
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.018530206754803658
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.009358581155538559
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.002273760037496686
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1219_764_111.png",
+            "true_class": "NEV",
+            "predicted_class": "BCC",
+            "confidence": 0.9919131994247437,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.9919131994247437
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.005802822764962912
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.0022610160522162914
+                },
+                {
+                    "class": "SEK",
+                    "score": 2.299429070262704e-05
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1304_3507_308.png",
+            "true_class": "NEV",
+            "predicted_class": "SEK",
+            "confidence": 0.7219981551170349,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.7219981551170349
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.27493175864219666
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.0016531453002244234
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.001416825340129435
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1401_1373_881.png",
+            "true_class": "NEV",
+            "predicted_class": "SEK",
+            "confidence": 0.6359379291534424,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.6359379291534424
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.3589043617248535
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.003246631473302841
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.0019111006986349821
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1401_1374_593.png",
+            "true_class": "NEV",
+            "predicted_class": "SEK",
+            "confidence": 0.633618950843811,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.633618950843811
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.3620157837867737
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.002937896177172661
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.0014274056302383542
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1503_1728_65.png",
+            "true_class": "NEV",
+            "predicted_class": "SEK",
+            "confidence": 0.8402398228645325,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.8402398228645325
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.15895162522792816
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.0004493378510233015
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.0003591837885323912
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1682_3052_873.png",
+            "true_class": "NEV",
+            "predicted_class": "BCC",
+            "confidence": 0.5167982578277588,
+            "is_wrong_prediction": true,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.5167982578277588
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.39084434509277344
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0860137864947319
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0063436212949454784
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1733_3239_389.png",
+            "true_class": "NEV",
+            "predicted_class": "NEV",
+            "confidence": 0.4971792995929718,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.4971792995929718
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.38433706760406494
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.08859939873218536
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.029884332790970802
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1755_3310_986.png",
+            "true_class": "NEV",
+            "predicted_class": "BCC",
+            "confidence": 0.9264039397239685,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.9264039397239685
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.06162603199481964
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.010999303311109543
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0009707226417958736
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1914_3821_427.png",
+            "true_class": "NEV",
+            "predicted_class": "SEK",
+            "confidence": 0.8750534653663635,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.8750534653663635
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.12232991307973862
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.0013723396696150303
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.001244309707544744
+                }
+            ]
+        },
+        {
+            "filename": "PAT_201_306_781.png",
+            "true_class": "NEV",
+            "predicted_class": "BCC",
+            "confidence": 0.7760647535324097,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.7760647535324097
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.21637199819087982
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.005377804394811392
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.002185425255447626
+                }
+            ]
+        },
+        {
+            "filename": "PAT_2080_4484_997.png",
+            "true_class": "NEV",
+            "predicted_class": "NEV",
+            "confidence": 0.5779088139533997,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.5779088139533997
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.2416134476661682
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.09733608365058899
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.08314164727926254
+                }
+            ]
+        },
+        {
+            "filename": "PAT_297_4307_924.png",
+            "true_class": "NEV",
+            "predicted_class": "NEV",
+            "confidence": 0.4886336326599121,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.4886336326599121
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.472474068403244
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.0286821611225605
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.01021024864166975
+                }
+            ]
+        },
+        {
+            "filename": "PAT_759_1433_914.png",
+            "true_class": "NEV",
+            "predicted_class": "BCC",
+            "confidence": 0.9434633255004883,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.9434633255004883
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.05191545560956001
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.004147421568632126
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.00047381941112689674
+                }
+            ]
+        },
+        {
+            "filename": "PAT_759_1433_973.png",
+            "true_class": "NEV",
+            "predicted_class": "BCC",
+            "confidence": 0.9913971424102783,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.9913971424102783
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.008438737131655216
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.00015589607937727123
+                },
+                {
+                    "class": "SEK",
+                    "score": 8.203000106732361e-06
+                }
+            ]
+        },
+        {
+            "filename": "PAT_897_1704_988.png",
+            "true_class": "NEV",
+            "predicted_class": "NEV",
+            "confidence": 0.5433912873268127,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.5433912873268127
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.2929631173610687
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.11178094893693924
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.051864612847566605
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1046_203_511.png",
+            "true_class": "SEK",
+            "predicted_class": "NEV",
+            "confidence": 0.4847155809402466,
+            "is_wrong_prediction": true,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.4847155809402466
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.2924218773841858
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.11208179593086243
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.11078065633773804
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1286_1000_517.png",
+            "true_class": "SEK",
+            "predicted_class": "NEV",
+            "confidence": 0.4708203375339508,
+            "is_wrong_prediction": true,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.4708203375339508
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.42677733302116394
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.05907455086708069
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.043327800929546356
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1286_999_824.png",
+            "true_class": "SEK",
+            "predicted_class": "NEV",
+            "confidence": 0.6371855735778809,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.6371855735778809
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.36098307371139526
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.0011467747390270233
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.000684627506416291
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1286_999_846.png",
+            "true_class": "SEK",
+            "predicted_class": "SEK",
+            "confidence": 0.5804957151412964,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.5804957151412964
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.41879791021347046
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.0003895823610946536
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.0003167440590914339
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1636_2869_595.png",
+            "true_class": "SEK",
+            "predicted_class": "ACK",
+            "confidence": 0.959179162979126,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.959179162979126
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.0193937961012125
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.01665564812719822
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.004771433770656586
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1636_2869_739.png",
+            "true_class": "SEK",
+            "predicted_class": "ACK",
+            "confidence": 0.8987287282943726,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.8987287282943726
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.08560743182897568
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.008399756625294685
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.007264070212841034
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1682_3050_600.png",
+            "true_class": "SEK",
+            "predicted_class": "NEV",
+            "confidence": 0.5134275555610657,
+            "is_wrong_prediction": true,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.5134275555610657
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.4855917692184448
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.0005830662557855248
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.00039763408130966127
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1755_3309_828.png",
+            "true_class": "SEK",
+            "predicted_class": "NEV",
+            "confidence": 0.9008192420005798,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.9008192420005798
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.057430002838373184
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.034768182784318924
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.006982523016631603
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1914_3822_863.png",
+            "true_class": "SEK",
+            "predicted_class": "SEK",
+            "confidence": 0.530674397945404,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.530674397945404
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.31667762994766235
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.0768176019191742
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0758303701877594
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1926_3871_371.png",
+            "true_class": "SEK",
+            "predicted_class": "BCC",
+            "confidence": 0.657254695892334,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "BCC",
+                    "score": 0.657254695892334
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.21313220262527466
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.11885326355695724
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.010759856551885605
+                }
+            ]
+        },
+        {
+            "filename": "PAT_194_298_367.png",
+            "true_class": "SEK",
+            "predicted_class": "NEV",
+            "confidence": 0.8977236151695251,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.8977236151695251
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.09888166934251785
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.0029349939431995153
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.00045971968211233616
+                }
+            ]
+        },
+        {
+            "filename": "PAT_194_298_945.png",
+            "true_class": "SEK",
+            "predicted_class": "NEV",
+            "confidence": 0.5326216816902161,
+            "is_wrong_prediction": true,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.5326216816902161
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.45030638575553894
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.010422885417938232
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.006649052258580923
+                }
+            ]
+        },
+        {
+            "filename": "PAT_1978_4004_82.png",
+            "true_class": "SEK",
+            "predicted_class": "NEV",
+            "confidence": 0.9155330061912537,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.9155330061912537
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.07931338250637054
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.004217962734401226
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.0009356424561701715
+                }
+            ]
+        },
+        {
+            "filename": "PAT_354_1814_619.png",
+            "true_class": "SEK",
+            "predicted_class": "SEK",
+            "confidence": 0.593169093132019,
+            "is_wrong_prediction": false,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "SEK",
+                    "score": 0.593169093132019
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.3465104401111603
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.0391358882188797
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.021184643730521202
+                }
+            ]
+        },
+        {
+            "filename": "PAT_354_1817_500.png",
+            "true_class": "SEK",
+            "predicted_class": "NEV",
+            "confidence": 0.8075981140136719,
+            "is_wrong_prediction": true,
+            "is_low_confidence": false,
+            "top_predictions": [
+                {
+                    "class": "NEV",
+                    "score": 0.8075981140136719
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.18418900668621063
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.006614013109356165
+                },
+                {
+                    "class": "ACK",
+                    "score": 0.0015989473322406411
+                }
+            ]
+        },
+        {
+            "filename": "PAT_93_361_231.png",
+            "true_class": "SEK",
+            "predicted_class": "ACK",
+            "confidence": 0.5830785632133484,
+            "is_wrong_prediction": true,
+            "is_low_confidence": true,
+            "top_predictions": [
+                {
+                    "class": "ACK",
+                    "score": 0.5830785632133484
+                },
+                {
+                    "class": "SEK",
+                    "score": 0.3239288926124573
+                },
+                {
+                    "class": "BCC",
+                    "score": 0.0644950121641159
+                },
+                {
+                    "class": "NEV",
+                    "score": 0.0284974854439497
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "accuracy": 0.7724358974358975,
+    "precision": 0.7763059069078347,
+    "recall": 0.7724358974358975,
+    "f1_score": 0.7725572799085801,
+    "epochs_trained": 10,
+    "classes": [
+        "ACK",
+        "BCC",
+        "NEV",
+        "SEK"
+    ]
+}

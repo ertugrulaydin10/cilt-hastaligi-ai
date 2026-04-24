@@ -1,0 +1,13 @@
+{
+    "total_images": 2298,
+    "existing_images": 0,
+    "missing_images": 2298,
+    "class_distribution": {
+        "BCC": 845,
+        "ACK": 730,
+        "NEV": 244,
+        "SEK": 235,
+        "SCC": 192,
+        "MEL": 52
+    }
+}

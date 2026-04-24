@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+venv/
+.env
+
+# Model dosyalari (cok buyuk)
+models/*.pth
+ml/models/
+ml/runs/
+*.pt
+.eggs/
+*.egg
+venv/
+.env
+
+# Node / React Native
+node_modules/
+.expo/
+*.log
+npm-debug.log*
+
+# Model dosyaları (çok büyük)
+models/*.pth
+
+# Veri seti (çok büyük)
+dataset/
+dataset.zip
+data/train/
+data/val/
+data/test/
+data/hard_examples_indomain/
+data/hard_examples_realworld/
+data/realworld_test/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git submodules (mobile içindeki .git)
+mobile/.git/
